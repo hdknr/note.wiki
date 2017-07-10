@@ -16,3 +16,4 @@ Welcome to the scriptogr.am wiki!
 # その他
 
 - [Linux](Linux)
+- [C#](csharp)
