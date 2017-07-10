@@ -1,0 +1,2 @@
+- #34
+- [ScriptCS の更新](https://github.com/hdknr/scriptogr.am/commit/7240c628b3827b68b4cca8f575167d47ca2e963a)
