@@ -1,4 +1,6 @@
-Welcome to the scriptogr.am wiki!
+# Taste
+
+- [Town](town)
 
 # Weather
 
