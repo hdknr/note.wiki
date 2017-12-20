@@ -1,1 +1,2 @@
 - [LOWYA （ロウヤ） パソコンデスク 北欧 デンマーク産 デスク 机 引き出し 2杯 スチール脚 木製 幅102cm ホワイト](https://www.amazon.co.jp/gp/product/B00JO5Y0XA/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)
+- 【サイズ】幅101.5ｘ奥行40ｘ高76.5cm　【重量】15.25kg　【耐荷重】天板30kg、引出4kg
