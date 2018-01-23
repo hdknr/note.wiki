@@ -2,6 +2,10 @@
 
 - [Town](town)
 
+# Public Data
+
+- [都道府県](https://gist.github.com/hdknr/5d4652c00dfd893ca87ba4d709951089)
+
 # Weather
 
 - [お天気Webサービス（Livedoor Weather Web Service / LWWS）](http://weather.livedoor.com/weather_hacks/webservice)
